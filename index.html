@@ -139,16 +139,16 @@
       .footer-top { grid-template-columns: 1fr; }
       .cta-btns { flex-direction: column; align-items: center; }
     }
-   .nav-mobile { display: none; }
-@media(max-width:640px) {
-  .nav-links { display: none; }
-  .nav-mobile { display: flex; position: fixed; bottom: 0; left: 0; right: 0; z-index: 999; background: var(--dark); border-top: 1px solid rgba(250,248,244,0.08); padding: 0; height: 58px; }
-  .nav-mobile a { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 10px 4px; font-size: 0.52rem; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; color: rgba(250,248,244,0.4); gap: 4px; transition: color 0.2s; }
-  .nav-mobile a:hover, .nav-mobile a.active { color: var(--gold); }
-  .nav-mobile svg { width: 18px; height: 18px; }
- body { padding-bottom: 58px; }
-  .wa-float { bottom: 70px; }
-}
+    .nav-mobile { display: none; }
+    @media(max-width:640px) {
+      .nav-links { display: none; }
+      .nav-mobile { display: flex; position: fixed; bottom: 0; left: 0; right: 0; z-index: 999; background: var(--dark); border-top: 1px solid rgba(250,248,244,0.08); padding: 0; height: 58px; }
+      .nav-mobile a { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 10px 4px; font-size: 0.52rem; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; color: rgba(250,248,244,0.4); gap: 4px; transition: color 0.2s; }
+      .nav-mobile a:hover, .nav-mobile a.active { color: var(--gold); }
+      .nav-mobile svg { width: 18px; height: 18px; }
+      body { padding-bottom: 58px; }
+      .wa-float { bottom: 70px; }
+    }
   </style>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LQM0Q54BCX"></script>
@@ -170,7 +170,6 @@
     <li><a href="proyectos.html">Proyectos</a></li>
     <li><a href="nosotros.html">Nosotros</a></li>
     <li><a href="faqs.html">FAQs</a></li>
-
   </ul>
   <a href="https://wa.me/5491162055558?text=Hola%20Gran%20Rosado!" class="nav-cta" target="_blank">Consultar</a>
 </nav>
@@ -187,9 +186,132 @@
   </div>
   <div class="hero-right">
     <div class="hero-overlay"></div>
-    <img src="img/IMG-20220929-WA0052.jpg" alt="Mesa Gran Rosado" />
+    <img loading=lazy src="img/IMG-20220929-WA0052.jpg" alt="Mesa Gran Rosado" />
   </div>
 </section>
+
+<!-- ===== PROMOS (inicio) ===== -->
+<section class="gr-promos" id="promos">
+  <div class="gr-promos__head">
+    <p class="gr-promos__eyebrow">Promociones</p>
+    <h2 class="gr-promos__title">Combos y precios</h2>
+    <p class="gr-promos__sub">Mesas de petiribí macizo, sillas y combos de comedor. Consultanos por WhatsApp.</p>
+  </div>
+
+  <div class="gr-promos__wrap">
+    <button class="gr-promos__arrow gr-promos__arrow--prev" type="button" aria-label="Anterior">&#8249;</button>
+
+    <div class="gr-promos__track">
+
+      <!-- SLIDE 2 -->
+      <article class="gr-promos__card">
+        <div class="gr-promos__img"><img loading=lazy src="img/slides/slide2.jpg" alt="Mesa de petiribí macizo con 6 sillas Ginger en pana"></div>
+        <a class="gr-promos__btn" target="_blank" rel="noopener" href="https://wa.me/5491162055558?text=Hola!%20Vi%20en%20la%20web%20el%20combo%20de%20mesa%20de%20petirib%C3%AD%20con%206%20sillas%20Ginger%20en%20pana.%20Quiero%20m%C3%A1s%20info.">Consultar por WhatsApp</a>
+      </article>
+
+      <!-- SLIDE 3 -->
+      <article class="gr-promos__card">
+        <div class="gr-promos__img"><img loading=lazy src="img/slides/slide3.jpg" alt="Sillas Ginger, Julieta, Bali kraft, Bali madera, Julieta con apoyabrazos y Abril con precios"></div>
+        <a class="gr-promos__btn" target="_blank" rel="noopener" href="https://wa.me/5491162055558?text=Hola!%20Vi%20las%20sillas%20en%20la%20web%20y%20quiero%20consultar.">Consultar por WhatsApp</a>
+      </article>
+
+      <!-- SLIDE 4 -->
+      <article class="gr-promos__card">
+        <div class="gr-promos__img"><img loading=lazy src="img/slides/slide4.jpg" alt="Mesa de petiribí macizo: medidas y precios"></div>
+        <a class="gr-promos__btn" target="_blank" rel="noopener" href="https://wa.me/5491162055558?text=Hola!%20Vi%20en%20la%20web%20la%20mesa%20de%20petirib%C3%AD%20macizo.%20Quiero%20m%C3%A1s%20info.">Consultar por WhatsApp</a>
+      </article>
+
+      <!-- SLIDE 5 -->
+      <article class="gr-promos__card">
+        <div class="gr-promos__img"><img loading=lazy src="img/slides/slide5.jpg" alt="Combo comedor: mesa de petiribí macizo 2,00 x 1,00 m con 6 sillas Bali"></div>
+        <a class="gr-promos__btn" target="_blank" rel="noopener" href="https://wa.me/5491162055558?text=Hola!%20Vi%20en%20la%20web%20el%20Combo%20Comedor%20con%20mesa%20de%20petirib%C3%AD%20y%206%20sillas%20Bali.%20Quiero%20m%C3%A1s%20info.">Consultar por WhatsApp</a>
+      </article>
+
+    </div>
+
+    <button class="gr-promos__arrow gr-promos__arrow--next" type="button" aria-label="Siguiente">&#8250;</button>
+  </div>
+
+  <div class="gr-promos__dots"></div>
+</section>
+
+<style>
+.gr-promos{background:#F5EDD8;color:#0a0805;padding:72px 0 56px;font-family:'Jost',sans-serif;overflow:hidden}
+.gr-promos__head{text-align:center;max-width:640px;margin:0 auto 36px;padding:0 20px}
+.gr-promos__eyebrow{margin:0 0 10px;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#C4622D;font-weight:500}
+.gr-promos__title{margin:0 0 12px;font-family:'Playfair Display',serif;font-size:clamp(32px,5vw,48px);font-weight:600;line-height:1.1}
+.gr-promos__sub{margin:0;font-size:17px;color:#5a4d3d}
+.gr-promos__wrap{position:relative;max-width:1240px;margin:0 auto}
+.gr-promos__track{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:8px 20px 24px;align-items:flex-start;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.gr-promos__track::-webkit-scrollbar{display:none}
+.gr-promos__card{flex:0 0 min(80vw,360px);scroll-snap-align:center;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(10,8,5,.12);display:flex;flex-direction:column}
+.gr-promos__card:first-child{margin-left:auto}
+.gr-promos__card:last-child{margin-right:auto}
+.gr-promos__img{position:relative;aspect-ratio:4/5;background:#efe6d6}
+.gr-promos__img img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
+.gr-promos__btn{display:block;margin:16px;padding:14px 18px;border-radius:999px;background:#0a0805;color:#F5EDD8;text-align:center;text-decoration:none;font-size:16px;font-weight:500;transition:background .2s}
+.gr-promos__btn:hover{background:#C4622D}
+.gr-promos__arrow{position:absolute;top:calc(50% - 40px);z-index:2;width:48px;height:48px;border:0;border-radius:50%;background:#0a0805;color:#F5EDD8;font-size:30px;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(10,8,5,.25);display:none}
+.gr-promos__arrow:hover{background:#C4622D}
+.gr-promos__arrow--prev{left:12px}
+.gr-promos__arrow--next{right:12px}
+.gr-promos__dots{display:flex;justify-content:center;gap:8px;margin-top:4px}
+.gr-promos__dots button{width:9px;height:9px;padding:0;border:0;border-radius:50%;background:rgba(10,8,5,.25);cursor:pointer}
+.gr-promos__dots button.is-active{background:#C4622D;width:24px;border-radius:5px}
+.gr-promos.no-scroll .gr-promos__dots{display:none}
+@media (min-width:768px){.gr-promos:not(.no-scroll) .gr-promos__arrow{display:block}}
+</style>
+
+<script>
+(function(){
+  var sec=document.getElementById('promos'); if(!sec) return;
+  var track=sec.querySelector('.gr-promos__track');
+  var cards=track.querySelectorAll('.gr-promos__card');
+  var dots=sec.querySelector('.gr-promos__dots');
+  var auto=null, tocado=false;
+
+  function ir(i){var c=cards[i];track.scrollTo({left:c.offsetLeft-(track.clientWidth-c.offsetWidth)/2});}
+  cards.forEach(function(c,i){
+    var b=document.createElement('button'); b.type='button';
+    b.setAttribute('aria-label','Ir a la promo '+(i+1));
+    b.onclick=function(){parar();ir(i);};
+    dots.appendChild(b);
+  });
+  function paso(){return cards[0].offsetWidth+24;}
+  sec.querySelector('.gr-promos__arrow--prev').onclick=function(){parar();track.scrollBy({left:-paso()});};
+  sec.querySelector('.gr-promos__arrow--next').onclick=function(){parar();track.scrollBy({left:paso()});};
+
+  function alFinal(){return track.scrollLeft+track.clientWidth>=track.scrollWidth-5;}
+  function actualizar(){
+    sec.classList.toggle('no-scroll',track.scrollWidth<=track.clientWidth+2);
+    var centro=track.scrollLeft+track.clientWidth/2, mejor=0, dist=1e9;
+    cards.forEach(function(c,i){var d=Math.abs(c.offsetLeft+c.offsetWidth/2-centro);if(d<dist){dist=d;mejor=i;}});
+    if(track.scrollLeft<5) mejor=0;
+    if(alFinal()) mejor=cards.length-1;
+    dots.querySelectorAll('button').forEach(function(b,i){b.classList.toggle('is-active',i===mejor);});
+  }
+
+  // Pasa solo cada 5 segundos; se detiene cuando la persona lo toca
+  function parar(){tocado=true;clearInterval(auto);}
+  function arrancar(){
+    clearInterval(auto);
+    auto=setInterval(function(){
+      if(tocado||sec.classList.contains('no-scroll')) return;
+      if(alFinal()) track.scrollTo({left:0}); else track.scrollBy({left:paso()});
+    },5000);
+  }
+  ['pointerdown','touchstart','wheel'].forEach(function(ev){track.addEventListener(ev,parar,{passive:true});});
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){if(e[0].isIntersecting&&!tocado) arrancar(); else clearInterval(auto);},{threshold:.4}).observe(sec);
+  } else { arrancar(); }
+
+  track.addEventListener('scroll',actualizar,{passive:true});
+  window.addEventListener('resize',actualizar);
+  actualizar();
+})();
+</script>
+<!-- ===== PROMOS (fin) ===== -->
+
 
 <div class="strip">
   <div class="strip-item"><div class="strip-dot"></div>Madera maciza</div>
@@ -212,28 +334,28 @@
   </div>
   <div class="cat-grid reveal">
     <a href="mesas.html" class="cat-card">
-      <div class="cat-img"><img src="img/proyectos/IMG-20220929-WA0052.jpg" alt="Mesas Gran Rosado" style="object-position: center 40%;" /></div>
+      <div class="cat-img"><img loading=lazy src="img/proyectos/IMG-20220929-WA0052.jpg" alt="Mesas Gran Rosado" style="object-position: center 40%;" /></div>
       <div class="cat-body">
         <div><div class="cat-name">Mesas</div><div class="cat-sub">Comedor · Ratonas · Con cotizador</div></div>
         <div class="cat-arrow"><svg width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></div>
       </div>
     </a>
     <a href="sillas.html" class="cat-card">
-      <div class="cat-img"><img src="img/sillasindex.png" alt="Sillas Gran Rosado" style="object-position: center center;" /></div>
+      <div class="cat-img"><img loading=lazy src="img/sillasindex.png" alt="Sillas Gran Rosado" style="object-position: center center;" /></div>
       <div class="cat-body">
         <div><div class="cat-name">Sillas</div><div class="cat-sub">Madera · Tapizado · Kraft</div></div>
         <div class="cat-arrow"><svg width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></div>
       </div>
     </a>
     <a href="medida.html" class="cat-card">
-      <div class="cat-img"><img src="img/proyectos/IMG-20250228-WA0056.jpg" alt="Muebles a medida" style="object-position: center 20%;" /></div>
+      <div class="cat-img"><img loading=lazy src="img/proyectos/IMG-20250228-WA0056.jpg" alt="Muebles a medida" style="object-position: center 20%;" /></div>
       <div class="cat-body">
         <div><div class="cat-name">A Medida</div><div class="cat-sub">Camas · Mesas de luz · Vajilleros</div></div>
         <div class="cat-arrow"><svg width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></div>
       </div>
     </a>
     <a href="proyectos.html" class="cat-card">
-      <div class="cat-img"><img src="img/proyectos/IMG-20230807-WA0040.jpg" alt="Proyectos Gran Rosado" style="object-position: center 30%;" /></div>
+      <div class="cat-img"><img loading=lazy src="img/proyectos/IMG-20230807-WA0040.jpg" alt="Proyectos Gran Rosado" style="object-position: center 30%;" /></div>
       <div class="cat-body">
         <div><div class="cat-name">Proyectos</div><div class="cat-sub">Residencial · Integral</div></div>
         <div class="cat-arrow"><svg width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></div>
@@ -253,7 +375,7 @@
     <p class="cot-box-title">Vista previa</p>
     <div class="slider-row">
       <div class="slider-label"><span>Largo</span><span class="slider-val" id="v-largo">160 cm</span></div>
-      <input type="range" id="s-largo" min="120" max="300" value="160" step="10" oninput="calcular()" />
+      <input type="range" id="s-largo" min="120" max="300" value="160" step="20" oninput="calcular()" />
     </div>
     <div class="slider-row">
       <div class="slider-label"><span>Ancho</span><span class="slider-val" id="v-ancho">80 cm</span></div>
@@ -282,14 +404,14 @@
     <a href="proyectos.html" class="gal-link">Ver todos los proyectos →</a>
   </div>
   <div class="masonry reveal">
-    <div class="masonry-item"><img src="img/proyectos/IMG-20220929-WA0052.jpg" alt="" /></div>
-    <div class="masonry-item"><img src="img/proyectos/IMG-20230612-WA0027.jpg" alt="" /></div>
-    <div class="masonry-item"><img src="img/proyectos/IMG-20250228-WA0056.jpg" alt="" /></div>
-    <div class="masonry-item"><img src="img/proyectos/IMG-20240107-WA0002.jpg" alt="" /></div>
-    <div class="masonry-item"><img src="img/proyectos/IMG-20230807-WA0040.jpg" alt="" /></div>
-    <div class="masonry-item"><img src="img/proyectos/IMG-20220526-WA0059.jpg" alt="" /></div>
-    <div class="masonry-item"><img src="img/proyectos/IMG-20221105-WA0013.jpg" alt="" /></div>
-    <div class="masonry-item"><img src="img/proyectos/IMG-20240130-WA0023.jpg" alt="" /></div>
+    <div class="masonry-item"><img loading=lazy src="img/proyectos/IMG-20220929-WA0052.jpg" alt="" /></div>
+    <div class="masonry-item"><img loading=lazy src="img/proyectos/IMG-20230612-WA0027.jpg" alt="" /></div>
+    <div class="masonry-item"><img loading=lazy src="img/proyectos/IMG-20250228-WA0056.jpg" alt="" /></div>
+    <div class="masonry-item"><img loading=lazy src="img/proyectos/IMG-20240107-WA0002.jpg" alt="" /></div>
+    <div class="masonry-item"><img loading=lazy src="img/proyectos/IMG-20230807-WA0040.jpg" alt="" /></div>
+    <div class="masonry-item"><img loading=lazy src="img/proyectos/IMG-20220526-WA0059.jpg" alt="" /></div>
+    <div class="masonry-item"><img loading=lazy src="img/proyectos/IMG-20221105-WA0013.jpg" alt="" /></div>
+    <div class="masonry-item"><img loading=lazy src="img/proyectos/IMG-20240130-WA0023.jpg" alt="" /></div>
   </div>
 </section>
 
@@ -322,7 +444,7 @@
       <h4>Empresa</h4>
       <ul>
         <li><a href="nosotros.html">Nosotros</a></li>
-    <li><a href="faqs.html">FAQs</a></li>
+        <li><a href="faqs.html">FAQs</a></li>
         <li><a href="proyectos.html">Galería</a></li>
         <li><a href="mesas.html">Cotizador</a></li>
       </ul>
@@ -356,9 +478,34 @@
   document.querySelectorAll('.reveal').forEach(r => obs.observe(r));
 
   const precios = {
-    micro: {'120x80':374989,'130x80':389000,'140x80':402427,'150x80':412000,'160x80':420719,'170x80':442000,'180x80':462791,'190x80':486000,'200x80':509070,'210x80':535000,'220x80':559977,'230x80':588000,'240x80':615975,'160x100':509070,'170x100':535000,'180x100':559977,'190x100':588000,'200x100':615974,'210x100':647000,'220x100':677571,'230x100':711000,'240x100':745328,'250x100':783000,'260x100':819861,'180x120':677573,'190x120':711000,'200x120':745329,'210x120':783000,'220x120':819863,'230x120':861000,'240x120':901849,'250x120':947000,'260x120':992034,'270x120':1042000,'280x120':1091237,'290x120':1146000,'300x120':1200361},
-    paraiso: {'120x80':457652,'130x80':474000,'140x80':491139,'150x80':502000,'160x80':513463,'170x80':539000,'180x80':564810,'190x80':593000,'200x80':621291,'210x80':652000,'220x80':683420,'230x80':718000,'240x80':751762,'160x100':621291,'170x100':652000,'180x100':683420,'190x100':718000,'200x100':751761,'210x100':789000,'220x100':826937,'230x100':868000,'240x100':909630,'250x100':955000,'260x100':1000593,'180x120':826938,'190x120':868000,'200x120':909631,'210x120':955000,'220x120':1000595,'230x120':1051000,'240x120':1100655,'250x120':1156000,'260x120':1210720,'270x120':1271000,'280x120':1331792,'290x120':1398000,'300x120':1464971},
-    pet: {'120x80':553759,'130x80':574000,'140x80':594278,'150x80':608000,'160x80':621291,'170x80':652000,'180x80':683420,'190x80':718000,'200x80':751762,'210x80':789000,'220x80':826938,'230x80':868000,'240x80':909632,'160x100':751762,'170x100':789000,'180x100':826938,'190x100':868000,'200x100':909630,'210x100':955000,'220x100':1000593,'230x100':1051000,'240x100':1100653,'250x100':1156000,'260x100':1210718,'180x120':1000596,'190x120':1051000,'200x120':1100654,'210x120':1156000,'220x120':1210720,'230x120':1271000,'240x120':1331792,'250x120':1398000,'260x120':1464971,'270x120':1538000,'280x120':1611468,'290x120':1692000,'300x120':1772615}
+    micro: {
+      '120x80':461447,'140x80':495212,'160x80':517722,'180x80':569494,'200x80':626443,'220x80':689087,'240x80':757996,
+      '160x100':626443,'180x100':689087,'200x100':757995,'220x100':833795,'240x100':917174,'260x100':1008891,
+      '180x120':833796,'200x120':917175,'220x120':1008893,'240x120':1109782,'260x120':1220761,'280x120':1342837,'300x120':1477120,
+      '100x100':517722,'120x120':573996,'140x140':731563,
+      '90x50':337328,'100x50':355085,'100x60':373772,'120x60':415303
+    },
+    paraiso: {
+      '120x80':507592,'140x80':544733,'160x80':569494,'180x80':626443,'200x80':689087,'220x80':757996,'240x80':833796,
+      '160x100':689087,'180x100':757996,'200x100':833795,'220x100':917174,'240x100':1008891,'260x100':1109781,
+      '180x120':917176,'200x120':1008892,'220x120':1109782,'240x120':1220761,'260x120':1342837,'280x120':1477120,'300x120':1624832,
+      '100x100':569494,'120x120':631395,'140x140':804719,
+      '90x50':371061,'100x50':390593,'100x60':411149,'120x60':456833
+    },
+    pet: {
+      '120x80':553759,'140x80':594278,'160x80':621291,'180x80':683420,'200x80':751762,'220x80':826938,'240x80':909632,
+      '160x100':751762,'180x100':826938,'200x100':909630,'220x100':1000593,'240x100':1100653,'260x100':1210718,
+      '180x120':1000596,'200x120':1100654,'220x120':1210720,'240x120':1331792,'260x120':1464971,'280x120':1611468,'300x120':1772615,
+      '100x100':621291,'120x120':688822,'140x140':877911,
+      '90x50':404810,'100x50':426119,'100x60':448544,'120x60':498383
+    },
+    marmol: {
+      '120x80':941391,'140x80':1010273,'160x80':1056194,'180x80':1161814,'200x80':1277995,'220x80':1405795,'240x80':1546374,
+      '160x100':1277995,'180x100':1405795,'200x100':1546372,'220x100':1701009,'240x100':1871110,
+      '180x120':1701012,'200x120':1871111,'220x120':2058224,'240x120':2264047,
+      '100x100':1056194,'120x120':1170998,'140x140':1492448,
+      '90x50':688177,'100x50':724402,'100x60':762524,'120x60':847251
+    }
   };
 
   let matActual = 'micro';
@@ -376,22 +523,17 @@
     document.getElementById('v-largo').textContent = largo + ' cm';
     document.getElementById('v-ancho').textContent = ancho + ' cm';
     const el = document.getElementById('precio-val');
-    if (matActual === 'marmol') {
-      const m2 = (parseInt(largo) * parseInt(ancho)) / 10000;
-      const precioMarmol = Math.round(m2 * 700000 / 1000) * 1000;
-      el.innerHTML = '<small>$</small>' + precioMarmol.toLocaleString('es-AR');
+    const key = largo + 'x' + ancho;
+    const precio = precios[matActual][key];
+    if (precio) {
+      el.innerHTML = '<small>$</small>' + precio.toLocaleString('es-AR');
     } else {
-      const key = largo + 'x' + ancho;
-      const precio = precios[matActual][key];
-      if (precio) {
-        el.innerHTML = '<small>$</small>' + precio.toLocaleString('es-AR');
-      } else {
-        el.innerHTML = '<small style="font-size:0.8rem;color:var(--light)">Consultar</small>';
-      }
+      el.innerHTML = '<small style="font-size:0.8rem;color:var(--light)">Consultar</small>';
     }
   }
   calcular();
 </script>
+
 <nav class="nav-mobile">
   <a href="index.html"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955a1.126 1.126 0 011.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"/></svg>Inicio</a>
   <a href="mesas.html"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z"/></svg>Mesas</a>
@@ -401,5 +543,6 @@
   <a href="nosotros.html"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/></svg>Nosotros</a>
   <a href="faqs.html"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path stroke-linecap="round" stroke-linejoin="round" d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3M12 17h.01"/></svg>FAQs</a>
 </nav>
+
 </body>
 </html>
